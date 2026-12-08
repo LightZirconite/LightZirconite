@@ -1,63 +1,47 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=000000&text=LIGHT%20ZIRCONITE&fontSize=70&fontColor=ffffff&desc=LAB%20•%20INFRA%20•%20VIBES&descSize=22&descAlignY=75" alt="header"/>
+<img src="./assets/header.svg" width="100%" alt="Light Zirconite. Native Linux apps, dev tools, self-hosted infra." />
 
-<br>
+<br />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Infrastructure+Architect;Oracle+Cloud+%26+OVH+Specialist;Nginx+Reverse+Proxy+Expert;Vibes+%26+Code+only." alt="Typing SVG" /></a>
+<br />
 
----
+I build small, fast, native software for Linux, plus the tools I wish existed.<br />
+My day job is offline-first B2B SaaS. That code is private, so everything here is built on the side.
 
-### ⬛ **SQUAD & INFRASTRUCTURE**
-*Everything is square, from deployment to domain management.*
-
-`Oracle VPS` • `OVHcloud` • `Nginx` • `Linux` • `Automation`
-
-**[🌐 Explore my projects (lgtw.tf)](https://lgtw.tf)**
-
----
+[stoatboard.com](https://stoatboard.com) &nbsp;·&nbsp; [All repositories](https://github.com/LightZirconite?tab=repositories)
 
 </div>
 
-### 🛠️ **TECH ARSENAL**
+### Projects
 
-<div align="left">
+- [**Kiln**](https://github.com/LightZirconite/Kiln) `C++` `Flatpak`<br />
+  Run Roblox and Roblox Studio on Linux.
+- [**instaCache**](https://github.com/LightZirconite/instaCache) `Rust` `GTK` `WebKit`<br />
+  Native Instagram client for Linux in a 517 KB binary.
+- [**Cadence**](https://github.com/LightZirconite/Cadence) `Rust` `Qt 6` `QML`<br />
+  Tracks and forecasts your Claude quota on Linux.
+- [**claude-account-switch**](https://github.com/LightZirconite/claude-account-switch) `TypeScript`<br />
+  Switch Claude Code and Codex accounts from a TUI.
+- [**Stoatboard**](https://github.com/LightZirconite/stoatboard) `Web`<br />
+  Server directory for Stoat, the Discord alternative.
+- [**Initra**](https://github.com/LightZirconite/Initra) `Go`<br />
+  Workstation bootstrapper for Windows and Linux.
 
-| **Category** | **Technologies** |
-| :--- | :--- |
-| **Development** | `Python` `Node.js` `Bash` `HTML/CSS` |
-| **Networking** | `Nginx` `DNS Management` `SSL/TLS` |
-| **Cloud & Servers** | `Oracle Cloud` `OVHcloud` `Proxmox` |
-| **Systems** | `Linux` `Ubuntu Server` |
+### Stack
 
-</div>
+<img src="https://skillicons.dev/icons?i=rust,cpp,ts,go,qt,gtk,linux,docker,nginx,cloudflare,bash,git&theme=dark" alt="Rust, C++, TypeScript, Go, Qt, GTK, Linux, Docker, Nginx, Cloudflare, Bash, Git" />
 
-<br>
+<br />
+
+<br />
+
+<br />
 
 <div align="center">
 
-### ⚡ **KNOWLEDGE GRID**
-<img src="https://skillicons.dev/icons?i=python,js,bash,linux,ubuntu,nginx,docker,proxmox,git,html&theme=dark" alt="skills" />
+<a href="https://open.spotify.com/playlist/0dNG7TUPbxQijbrjTOys1m"><img src="https://img.shields.io/badge/ON_REPEAT-WERENOI-000000?style=for-the-badge&logo=spotify&logoColor=white" alt="On repeat: Werenoi, on Spotify" /></a>
 
----
-
-<div align="center">
-
-### 🎧 **VIBES & TUNES**
-*Inspired by Werenoi's universe.*
-
-<a href="https://open.spotify.com/playlist/0dNG7TUPbxQijbrjTOys1m?si=edc9be0e5ef14742">
-<img src="https://img.shields.io/badge/NOW_PLAYING-WERENOI-000000?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
-</a>
-
-<br><br>
-
-`It's square.`
-
-<img src="https://komarev.com/ghpvc/?username=LightZirconite&label=SQUAD+VISITS&color=000000&style=for-the-badge" alt="views" />
-
-<br><br>
-
-<img src="https://github.com/user-attachments/assets/cf301f60-0bef-4a8e-bc53-8999b3ac11ab" width="400" alt="Werenoi" style="border-radius: 10px; border: 2px solid #333;">
+`C'est carré.`
 
 </div>
